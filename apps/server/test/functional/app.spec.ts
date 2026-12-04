@@ -27,6 +27,9 @@ describe('Test injection of config into Express App', () => {
 			serverPort(): string {
 				return '54321';
 			},
+			serverBindIp(): string {
+				return '127.0.0.1';
+			},
 			openApiPath(): string {
 				return '/test-path';
 			},
@@ -50,6 +53,12 @@ describe('Test injection of config into Express App', () => {
 			},
 			mongoUrl(): string {
 				return 'localhost:27017';
+			},
+			mongoTls(): boolean {
+				return false;
+			},
+			mongoTlsCAFile(): string {
+				return '';
 			},
 		};
 

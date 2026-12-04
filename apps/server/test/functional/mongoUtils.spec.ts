@@ -27,6 +27,9 @@ describe('Test mongo URI construction', () => {
 			serverPort(): string {
 				throw new Error('Not Implemented');
 			},
+			serverBindIp(): string {
+				throw new Error('Not Implemented');
+			},
 			openApiPath(): string {
 				throw new Error('Not Implemented');
 			},
@@ -49,6 +52,12 @@ describe('Test mongo URI construction', () => {
 				return 'lectern';
 			},
 			mongoUrl(): string {
+				return '';
+			},
+			mongoTls(): boolean {
+				return false;
+			},
+			mongoTlsCAFile(): string {
 				return '';
 			},
 		};
