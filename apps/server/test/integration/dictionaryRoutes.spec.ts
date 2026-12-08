@@ -68,6 +68,18 @@ const testConfig: AppConfig = {
 	mongoUrl(): string {
 		return 'http://example.com';
 	},
+
+	serverBindIp(): string {
+		return process.env.BIND_IP || '0.0.0.0';
+	},
+
+	mongoTls(): boolean {
+		return false;
+	},
+
+	mongoTlsCAFile(): string {
+		return '';
+	},
 };
 
 const app = App(testConfig);
